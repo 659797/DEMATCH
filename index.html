@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shop modern clothing at DEMATCH Sri Lanka.">
+    <meta name="theme-color" content="#09060F">
+    <title>DEMATCH | Wear Your Identity</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <div class="announcement">DEMATCH — YOUR STYLE. YOUR IDENTITY.</div>
+
+    <header class="header">
+        <a href="#home" class="logo">DEMATCH</a>
+
+        <nav class="navigation">
+            <a href="#home">HOME</a>
+            <a href="#categories">CATEGORIES</a>
+            <a href="#shop">SHOP</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+        <a href="#shop" class="nav-button">SHOP NOW ↗</a>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">THE NEW FASHION GENERATION</p>
+                <h1>WEAR YOUR<br><span>IDENTITY.</span></h1>
+
+                <p class="hero-description">
+                    Fashion is more than what you wear.
+                    It's how you express yourself.
+                    Discover your style with DEMATCH.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#shop" class="primary-button">EXPLORE COLLECTION ↗</a>
+                    <a href="#about" class="text-button">OUR STORY</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div><strong>06</strong><span>CATEGORIES</span></div>
+                    <div><strong>01</strong><span>IDENTITY</span></div>
+                    <div><strong>∞</strong><span>POSSIBILITIES</span></div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1200" alt="Fashion editorial">
+                <div class="hero-image-label">
+                    <span>DEMATCH COLLECTION</span>
+                    <strong>STYLE WITHOUT LIMITS.</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="section categories-section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FIND YOUR STYLE</p>
+                    <h2>SHOP BY CATEGORY<span>.</span></h2>
+                </div>
+                <p>Explore our six fashion collections.</p>
+            </div>
+
+            <div class="category-grid">
+                <button class="category-card" data-category="T-Shirts">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700" alt="T-shirts">
+                    <span>T-SHIRTS</span><small>EXPLORE ↗</small>
+                </button>
+                <button class="category-card" data-category="Shirts">
+                    <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=700" alt="Shirts">
+                    <span>SHIRTS</span><small>EXPLORE ↗</small>
+                </button>
+                <button class="category-card" data-category="Shorts">
+                    <img src="https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=700" alt="Shorts">
+                    <span>SHORTS</span><small>EXPLORE ↗</small>
+                </button>
+                <button class="category-card" data-category="Caps">
+                    <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=700" alt="Caps">
+                    <span>CAPS</span><small>EXPLORE ↗</small>
+                </button>
+                <button class="category-card" data-category="Frocks">
+                    <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=700" alt="Frocks">
+                    <span>FROCKS</span><small>EXPLORE ↗</small>
+                </button>
+                <button class="category-card" data-category="Skirts">
+                    <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=700" alt="Skirts">
+                    <span>SKIRTS</span><small>EXPLORE ↗</small>
+                </button>
+            </div>
+        </section>
+
+        <section class="section shop-section" id="shop">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE DEMATCH COLLECTION</p>
+                    <h2>FRESH DROPS<span>.</span></h2>
+                </div>
+                <p>Find your next favourite piece.</p>
+            </div>
+
+            <div class="shop-toolbar">
+                <div class="filters">
+                    <button class="filter active" data-filter="All">ALL</button>
+                    <button class="filter" data-filter="T-Shirts">T-SHIRTS</button>
+                    <button class="filter" data-filter="Shirts">SHIRTS</button>
+                    <button class="filter" data-filter="Shorts">SHORTS</button>
+                    <button class="filter" data-filter="Caps">CAPS</button>
+                    <button class="filter" data-filter="Frocks">FROCKS</button>
+                    <button class="filter" data-filter="Skirts">SKIRTS</button>
+                </div>
+
+                <input type="search" id="searchInput" placeholder="Search products..." aria-label="Search products">
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section class="campaign">
+            <div class="campaign-content">
+                <p class="eyebrow">THIS IS DEMATCH</p>
+                <h2>NOT JUST<br>FASHION.<br><span>AN IDENTITY.</span></h2>
+                <a href="#shop" class="primary-button">DISCOVER THE COLLECTION ↗</a>
+            </div>
+            <div class="campaign-image">
+                <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=1200" alt="Fashion collection">
+            </div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <p class="eyebrow">WHO WE ARE</p>
+            <h2>WELCOME TO <span>DEMATCH.</span></h2>
+            <p>
+                DEMATCH is a modern clothing brand created for people who love
+                expressing their individuality through fashion. From everyday
+                T-shirts and shirts to stylish shorts, caps, frocks and skirts,
+                we bring together contemporary fashion and personal expression.
+                We believe your style should represent who you are.
+                Wear your identity. Be different. Be DEMATCH.
+            </p>
+            <div class="about-logo">DEMATCH</div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">WE ARE HERE FOR YOU</p>
+                    <h2>GET IN TOUCH<span>.</span></h2>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+                <a href="mailto:dematchlk@gmail.com" class="contact-card">
+                    <span>EMAIL</span><strong>dematchlk@gmail.com</strong><small>SEND AN EMAIL ↗</small>
+                </a>
+                <a href="tel:+94772933601" class="contact-card">
+                    <span>PHONE</span><strong>+94 77 293 3601</strong><small>CALL US ↗</small>
+                </a>
+                <a href="https://www.instagram.com/Dematch/" target="_blank" rel="noopener" class="contact-card">
+                    <span>INSTAGRAM</span><strong>@Dematch</strong><small>FOLLOW US ↗</small>
+                </a>
+                <a href="https://www.facebook.com/Dematch" target="_blank" rel="noopener" class="contact-card">
+                    <span>FACEBOOK</span><strong>Dematch</strong><small>CONNECT WITH US ↗</small>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#home" class="logo">DEMATCH</a>
+        <p>WEAR YOUR IDENTITY.</p>
+        <div class="footer-links">
+            <a href="#shop">SHOP</a>
+            <a href="#about">ABOUT US</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+        <div class="footer-bottom">© <span id="currentYear"></span> DEMATCH. ALL RIGHTS RESERVED.</div>
+    </footer>
+
+    <!-- FLOATING CART -->
+    <button class="floating-cart" id="openCart">
+        <span class="bag-icon">▱</span>
+        <span>YOUR BAG</span>
+        <span class="cart-count" id="cartCount">0</span>
+    </button>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <div>
+                <p class="eyebrow">YOUR SELECTION</p>
+                <h2>YOUR BAG<span>.</span></h2>
+            </div>
+            <button class="close-button" id="closeCart" aria-label="Close cart">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>SUBTOTAL</span>
+                <strong id="cartTotal">LKR 0.00</strong>
+            </div>
+            <button class="checkout-button" id="checkoutButton">PROCEED TO CHECKOUT ↗</button>
+            <p>SECURE CHECKOUT · DEMATCH</p>
+        </div>
+    </aside>
+
+    <!-- PRODUCT DETAILS MODAL -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal product-modal">
+            <button class="modal-close" data-close-modal="productModal" aria-label="Close">×</button>
+            <div id="productDetails"></div>
+        </div>
+    </div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal checkout-modal">
+            <button class="modal-close" data-close-modal="checkoutModal" aria-label="Close">×</button>
+
+            <div class="checkout-heading">
+                <p class="eyebrow">ALMOST YOURS</p>
+                <h2>CHECKOUT<span>.</span></h2>
+                <p>Enter your details to prepare your DEMATCH order.</p>
+            </div>
+
+            <form id="checkoutForm">
+                <div class="form-section">
+                    <h3>01 — CUSTOMER DETAILS</h3>
+
+                    <div class="form-grid">
+                        <label>
+                            Full name *
+                            <input type="text" name="customerName" required maxlength="100" autocomplete="name">
+                        </label>
+
+                        <label>
+                            Phone number *
+                            <input type="tel" name="phone" required maxlength="20" placeholder="07XXXXXXXX" autocomplete="tel">
+                        </label>
+
+                        <label class="full-width">
+                            Email address *
+                            <input type="email" name="email" required maxlength="150" autocomplete="email">
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>02 — DELIVERY DETAILS</h3>
+
+                    <label>
+                        Delivery method *
+                        <select name="deliveryMethod" id="deliveryMethod" required>
+                            <option value="delivery">Home delivery</option>
+                            <option value="pickup">Store pickup</option>
+                        </select>
+                    </label>
+
+                    <div id="addressFields">
+                        <label>
+                            Delivery address *
+                            <textarea name="address" id="deliveryAddress" rows="3" maxlength="500" placeholder="House number, street and area"></textarea>
+                        </label>
+
+                        <div class="form-grid">
+                            <label>
+                                City *
+                                <input type="text" name="city" id="deliveryCity" maxlength="80">
+                            </label>
+
+                            <label>
+                                Postal code
+                                <input type="text" name="postalCode" maxlength="15">
+                            </label>
+                        </div>
+                    </div>
+
+                    <label>
+                        Order note (optional)
+                        <textarea name="orderNote" rows="2" maxlength="300" placeholder="Any special instructions?"></textarea>
+                    </label>
+                </div>
+
+                <div class="form-section">
+                    <h3>03 — ORDER SUMMARY</h3>
+                    <div id="checkoutSummary"></div>
+
+                    <div class="summary-line">
+                        <span>Subtotal</span>
+                        <strong id="checkoutSubtotal">LKR 0.00</strong>
+                    </div>
+
+                    <div class="summary-line">
+                        <span>Delivery</span>
+                        <strong id="deliveryFee">LKR 0.00</strong>
+                    </div>
+
+                    <div class="summary-line grand-total">
+                        <span>TOTAL</span>
+                        <strong id="checkoutTotal">LKR 0.00</strong>
+                    </div>
+                </div>
+
+                <p class="checkout-notice">
+                    Payment is not connected yet. This stage prepares and validates
+                    your order details only. You will not be charged.
+                </p>
+
+                <button type="submit" class="checkout-button submit-order">
+                    REVIEW MY ORDER ↗
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ORDER REVIEW MODAL -->
+    <div class="modal-overlay" id="reviewModal">
+        <div class="modal review-modal">
+            <button class="modal-close" data-close-modal="reviewModal" aria-label="Close">×</button>
+            <p class="eyebrow">PLEASE CHECK YOUR DETAILS</p>
+            <h2>ORDER REVIEW<span>.</span></h2>
+            <div id="reviewContent"></div>
+            <button id="confirmOrder" class="checkout-button">CONFIRM ORDER DETAILS</button>
+            <button id="backToCheckout" class="secondary-button">GO BACK AND EDIT</button>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+</body>
+</html>
